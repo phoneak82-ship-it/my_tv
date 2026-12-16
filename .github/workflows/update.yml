@@ -1,6 +1,8 @@
 name: Update playlist and EPG
 
 on:
+  repository_dispatch:
+    types: [update]
   workflow_dispatch:
   schedule:
     - cron: "23 */12 * * *"
