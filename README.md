@@ -6,11 +6,11 @@
 
 | Что | URL |
 |---|---|
-| Плейлист | `https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/russia-tv.m3u` |
-| Резервный плейлист | `https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/russia-tv-backup.m3u` |
-| EPG | `https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml` |
-| EPG (gzip) | `https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml.gz` |
-| Отчёт по EPG | `https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg-report.txt` |
+| Плейлист | `https://phoneak82-ship-it.github.io/my_tv/russia-tv.m3u` |
+| Резервный плейлист | `https://phoneak82-ship-it.github.io/my_tv/russia-tv-backup.m3u` |
+| EPG | `https://phoneak82-ship-it.github.io/my_tv/epg.xml` |
+| EPG (gzip) | `https://phoneak82-ship-it.github.io/my_tv/epg.xml.gz` |
+| Отчёт по EPG | `https://phoneak82-ship-it.github.io/my_tv/epg-report.txt` |
 
 Вставляй в плеер (TiviMate, OTT Navigator, IPTV Smarters, Kodi) ссылку на плейлист. EPG можно указать отдельно — ту же ссылку `epg.xml`.
 

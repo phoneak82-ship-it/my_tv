@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml" x-tvg-url="https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml"
+#EXTM3U url-tvg="https://phoneak82-ship-it.github.io/my_tv/epg.xml" x-tvg-url="https://phoneak82-ship-it.github.io/my_tv/epg.xml"
 # Резервные потоки для russia-tv.m3u (те же tvg-id / tvg-chno)
 # Использовать, только если основной поток из russia-tv.m3u не работает
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-chno="1" tvg-name="Первый канал [резерв]" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Мультиплекс 1 (резерв)",Первый канал [резерв]

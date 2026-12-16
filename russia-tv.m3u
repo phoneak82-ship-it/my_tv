@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml" x-tvg-url="https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml"
+#EXTM3U url-tvg="https://phoneak82-ship-it.github.io/my_tv/epg.xml" x-tvg-url="https://phoneak82-ship-it.github.io/my_tv/epg.xml"
 # IPTV: 1-й и 2-й мультиплексы РФ + русскоязычные каналы
 # Порядок: 1-й мультиплекс (10) -> 2-й мультиплекс (9) -> тематические группы
 # Группы: Мультиплекс 1 (10) -> Мультиплекс 2 (9) -> Региональные (Северная Осетия) (3) -> Новости (3) -> Кино (3) -> Сериалы (10) -> Развлекательные (6) -> Детям (2) -> Познавательные (6) -> Музыка (2) -> Спорт (3)

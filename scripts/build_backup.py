@@ -51,7 +51,7 @@ def main():
 
     epg_url = os.environ.get(
         "EPG_URL",
-        "https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml",
+        "https://phoneak82-ship-it.github.io/my_tv/epg.xml",
     )
     lines = [f'#EXTM3U url-tvg="{epg_url}" x-tvg-url="{epg_url}"',
              "# Резервные потоки для russia-tv.m3u (те же tvg-id / tvg-chno)",
