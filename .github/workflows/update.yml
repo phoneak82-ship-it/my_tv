@@ -1,0 +1,61 @@
+name: Update playlist and EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */12 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh mediavitrina tokens (best effort)
+        run: python3 scripts/refresh_vitrina.py || true
+
+      - name: Build playlists
+        run: |
+          python3 scripts/build.py
+          python3 scripts/build_backup.py
+
+      - name: Build EPG
+        run: |
+          python3 scripts/build_epg.py \
+            --source-url https://doas.top/epg.xml.gz \
+            --out epg.xml \
+            --report epg-report.txt
+
+      - name: Validate EPG
+        run: python3 scripts/build_epg.py --validate epg.xml
+
+      - name: Publish to gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          mkdir -p public
+          cp russia-tv.m3u russia-tv-backup.m3u epg.xml epg.xml.gz epg-report.txt public/
+          touch public/.nojekyll
+          cd public
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin gh-pages

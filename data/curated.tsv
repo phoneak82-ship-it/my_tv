@@ -1,0 +1,86 @@
+# Курированный список каналов. Формат: tvg-id|Название|URL
+# Порядок строк = порядок в плейлисте; tvg-chno = сквозной номер (1..N).
+# Строка '#GROUP <name>' задаёт group-title для последующих строк.
+# Мультиплексы 1-2 — в официальном порядке РТРС, менять его нельзя (проверяется validate_m3u.py).
+# По требованию исключены Спас и религиозные каналы (Союз, Hope Channel Russia, Царьград).
+# Добавлена группа «Региональные (Северная Осетия)» (3 канала); межрегиональный «Кавказ 24» не включён.
+# Прочие региональные каналы и обскурные/низкокачественные источники удалены (см. COMPARE-iptvtv.md, SOURCES-OTHER.md).
+
+#GROUP Мультиплекс 1
+ChannelOne.ru|Первый канал|https://edge02d.mediavitrina.ru/hls-livef5/1tv/index.m3u8?token=v2.RbtZOdQ-AxPxCrg-LcyCZzt3unRnUhgY8sOK32dqxds.3RCT0yhcxXRiASzXqB_po2b8i45fm25nmGEkpTQ9UxY.1797987973.d64b59d75be6dade1c4125f33e60261a
+Russia1.ru|Россия-1|https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+Match.ru|Матч ТВ|https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=m2PG3kgbSeJPWf3JkSFf2w&e=2097275697&scheme=https
+NTV.ru|НТВ|https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
+Channel5.ru|Пятый канал|https://edge04p.mediavitrina.ru/hls-livef7/5tv/index.m3u8?token=v2.HkesZoydN21juK1pIN_HnUZuDjcM3m_44L_4I-B5eJw.qc-koHaw4xyTalqXL-LFC93BMckpyGapBjl7UQ_E8Ys.1797987976.aa6a746cb829028e32e0c0615a32975a
+RussiaK.ru|Россия-К|https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+Russia24.ru|Россия-24|https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+Carousel.ru|Карусель|https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+OTR.ru|ОТР|https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=7djS6ngILUS7XSRUwJ-kqg&e=2097275697&scheme=https
+TVCentr.ru|ТВ Центр|https://edge06d.mediavitrina.ru/hls-livef5/tvc/index.m3u8?token=v2.YGg05NGv6hS2_jxPRxNAAlMD8bN7Oa8eutyOXy11ao0.ZnO-0Fl1vrKfhjcpchw13zgj3yNAcUR9t295EiUI_4Y.1797988022.0d2187a186cdeddfd7553b99e5eedd6f
+
+#GROUP Мультиплекс 2
+RENTV.ru|РЕН ТВ|https://edge02r.mediavitrina.ru/hls-livef6/ren-tv/index.m3u8?token=v2.kGQ-cawemsXs6kcaXgvsPXKn3I_yKW6s_FuWRaeanzI.MqgZOnstZWDuGmb8gKCrMzp0cFzVFqY8x9vDnHITVu0.1797987979.e353703761352febe9141a636d4b5dff
+STS.ru|СТС|https://edge06r.mediavitrina.ru/hls-livef5/ctc/index.m3u8?token=v2.TYNxLKrE-ZYKrtWhBiwYHqsjOtjwluJ-hQE_0wkIr2I.HB7n-j_bI6uorNU-0KTZOWw5KiQZDUqWkz_ok0ZWTn8.1797988014.74e9f1c6f91303b3cd364aef006d2900
+Domashniy.ru|Домашний|https://edge02d.mediavitrina.ru/hls-livef5/ctc-dom/index.m3u8?token=v2.eTJlhMqPuCEE04M--3PmcWWuoqOw2yYepzoz_vMJwNg.eGZdabyTGjSCziA2bC3Azbln_kbjvfoEswf80eunJpQ.1797988019.4c4d0eda77237dc5877e64a4308c9775
+TV3.ru|ТВ-3|https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=CwRMKug7HBPEGXDDNlsuAQ&e=2097275697&scheme=https
+Friday.ru|Пятница!|https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=VUjijBfB6WxPLkGv7qt-9A&e=2097275698&scheme=https
+Zvezda.ru|Звезда|https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+Mir.ru|Мир|http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+TNT.ru|ТНТ|https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=6GqN2ZQzwi-y8A-A1fkj8Q&e=2097275699&scheme=https
+MuzTV.ru|Муз-ТВ|https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=T8f7qaa15_8_dvbQWeJFFw&e=2097275700&scheme=https
+
+#GROUP Региональные (Северная Осетия)
+Russia1Vladikavkaz.ru|Россия 1. Владикавказ|https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8
+Russia24Vladikavkaz.ru|Россия 24. Владикавказ|https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8
+OsetiyaIryston.ru|Осетия-Ирыстон|https://osir.mediacdn.ru/cdn/osetia/tracks-v1a1/mono.ts.m3u8?filter.tracks=v1v2v3a1
+
+#GROUP Новости
+Mir24.ru|Мир 24|http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+Izvestia.ru|Известия|http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+RT.ru|RT|https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+
+#GROUP Кино
+Smotrim100Klassika.ru|Смотрим 100% Классика|https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+Smotrim100Gorkogo.ru|Смотрим 100% Горького|https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+Smotrim100Prazdnik.ru|Смотрим 100% Праздник|https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+
+#GROUP Сериалы
+Smotrim100Lyubov.ru|Смотрим 100% Любовь|https://stream.smotrim.ru/hls2/fasttv01/playlist_3.m3u8
+Smotrim100Serial.ru|Смотрим 100% Сериал|https://stream.smotrim.ru/hls2/fasttv10/playlist_3.m3u8
+Smotrim100Muzhskoe.ru|Смотрим 100% Мужское|https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+Nevskiy.ru|Невский|https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+Pes.ru|Пёс|https://cdn-dvr.ntv.ru/Pes/index.m3u8
+Perviyotdel.ru|Первый отдел|https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+Skorayapomoshch.ru|Скорая помощь|https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+Shef.ru|Шеф|https://cdn-dvr.ntv.ru/Shef/index.m3u8
+Balabol.ru|Балабол|https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+5minuttishiny.ru|5 минут тишины|https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+
+#GROUP Развлекательные
+2x2.ru|2x2|http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
+TNT4.ru|ТНТ4|https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=0viG1L31EmevZ9MCpvB68g&e=2097275701&scheme=https
+Subbota.ru|Суббота!|https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+U.ru|U|https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https
+Smotrim100k1.ru|Смотрим 100% к одному|https://stream.smotrim.ru/hls2/fasttv08/playlist_3.m3u8
+Smotrim100Talkshow.ru|Смотрим 100% Ток-шоу|https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+
+#GROUP Детям
+Smotrim100Detskoe.ru|Смотрим 100% Детское|https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+Solnce.ru|Солнце|https://tv.mediacdn.ru/live/solntse/playlist.m3u8
+
+#GROUP Познавательные
+Smotrim100Fakty.ru|Смотрим 100% Факты|https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+UniverTV.ru|Универ ТВ|https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
+RZDTV.ru|РЖД ТВ|http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+Prodvizhenie.ru|Продвижение|http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
+BigAsia.ru|Большая Азия|http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+SmotrimChestnyyDetektiv.ru|Смотрим: Честный Детектив|https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+
+#GROUP Музыка
+RUTV.ru|RU.TV|https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+MuzSoyuz.ru|Муз-Союз|https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+
+#GROUP Спорт
+FONTV.ru|FON TV|https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
+Volleyball.ru|Волейбол|https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+Sportivnyy.ru|Спортивный|https://live-3.otcnet.ru/sportivny/index.m3u8

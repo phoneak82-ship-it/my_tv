@@ -1,0 +1,105 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml" x-tvg-url="https://raw.githubusercontent.com/phoneak82-ship-it/my_tv/gh-pages/epg.xml"
+# Резервные потоки для russia-tv.m3u (те же tvg-id / tvg-chno)
+# Использовать, только если основной поток из russia-tv.m3u не работает
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-chno="1" tvg-name="Первый канал [резерв]" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Мультиплекс 1 (резерв)",Первый канал [резерв]
+https://cdn03.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-chno="1" tvg-name="Первый канал [резерв]" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Мультиплекс 1 (резерв)",Первый канал [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-chno="2" tvg-name="Россия-1 [резерв]" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Мультиплекс 1 (резерв)",Россия-1 [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-chno="2" tvg-name="Россия-1 [резерв]" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Мультиплекс 1 (резерв)",Россия-1 [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-chno="2" tvg-name="Россия-1 [резерв]" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Мультиплекс 1 (резерв)",Россия-1 [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-chno="4" tvg-name="НТВ [резерв]" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Мультиплекс 1 (резерв)",НТВ [резерв]
+https://cdn.ntv.ru/ntv-spb/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-chno="4" tvg-name="НТВ [резерв]" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Мультиплекс 1 (резерв)",НТВ [резерв]
+https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-chno="4" tvg-name="НТВ [резерв]" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Мультиплекс 1 (резерв)",НТВ [резерв]
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-chno="5" tvg-name="Пятый канал [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="Мультиплекс 1 (резерв)",Пятый канал [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-chno="6" tvg-name="Россия-К [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Мультиплекс 1 (резерв)",Россия-К [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-chno="6" tvg-name="Россия-К [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Мультиплекс 1 (резерв)",Россия-К [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-chno="6" tvg-name="Россия-К [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Мультиплекс 1 (резерв)",Россия-К [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-chno="7" tvg-name="Россия-24 [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="Мультиплекс 1 (резерв)",Россия-24 [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-chno="7" tvg-name="Россия-24 [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="Мультиплекс 1 (резерв)",Россия-24 [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-chno="7" tvg-name="Россия-24 [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="Мультиплекс 1 (резерв)",Россия-24 [резерв]
+https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia24-sd/index.m3u8
+#EXTINF:-1 tvg-id="Carousel.ru" tvg-chno="8" tvg-name="Карусель [резерв]" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Мультиплекс 1 (резерв)",Карусель [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 tvg-id="Carousel.ru" tvg-chno="8" tvg-name="Карусель [резерв]" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Мультиплекс 1 (резерв)",Карусель [резерв]
+https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 tvg-id="OTR.ru" tvg-chno="9" tvg-name="ОТР [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="Мультиплекс 1 (резерв)",ОТР [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-chno="10" tvg-name="ТВ Центр [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Мультиплекс 1 (резерв)",ТВ Центр [резерв]
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-chno="10" tvg-name="ТВ Центр [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Мультиплекс 1 (резерв)",ТВ Центр [резерв]
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-chno="11" tvg-name="РЕН ТВ [резерв]" tvg-logo="https://i.imgur.com/0Tu5lte.png" group-title="Мультиплекс 2 (резерв)",РЕН ТВ [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 tvg-id="STS.ru" tvg-chno="12" tvg-name="СТС [резерв]" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Мультиплекс 2 (резерв)",СТС [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-chno="13" tvg-name="Домашний [резерв]" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="Мультиплекс 2 (резерв)",Домашний [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 tvg-id="TV3.ru" tvg-chno="14" tvg-name="ТВ-3 [резерв]" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="Мультиплекс 2 (резерв)",ТВ-3 [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-chno="15" tvg-name="Пятница! [резерв]" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Мультиплекс 2 (резерв)",Пятница! [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-chno="15" tvg-name="Пятница! [резерв]" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Мультиплекс 2 (резерв)",Пятница! [резерв]
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-chno="16" tvg-name="Звезда [резерв]" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Мультиплекс 2 (резерв)",Звезда [резерв]
+https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-chno="16" tvg-name="Звезда [резерв]" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Мультиплекс 2 (резерв)",Звезда [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-chno="17" tvg-name="Мир [резерв]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Мультиплекс 2 (резерв)",Мир [резерв]
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-chno="17" tvg-name="Мир [резерв]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Мультиплекс 2 (резерв)",Мир [резерв]
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-chno="17" tvg-name="Мир [резерв]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Мультиплекс 2 (резерв)",Мир [резерв]
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="TNT.ru" tvg-chno="18" tvg-name="ТНТ [резерв]" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Мультиплекс 2 (резерв)",ТНТ [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru" tvg-chno="19" tvg-name="Муз-ТВ [резерв]" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Мультиплекс 2 (резерв)",Муз-ТВ [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 tvg-id="OsetiyaIryston.ru" tvg-chno="22" tvg-name="Осетия-Ирыстон [резерв]" tvg-logo="https://i.imgur.com/N0Zn4zU.png" group-title="Региональные (Северная Осетия) (резерв)",Осетия-Ирыстон [резерв]
+https://osir.mediacdn.ru/cdn/osetia/tracks-v2a1/mono.ts.m3u8?filter.tracks=v1v2v3a1
+#EXTINF:-1 tvg-id="RT.ru" tvg-chno="25" tvg-name="RT [резерв]" tvg-logo="https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540" group-title="Новости (резерв)",RT [резерв]
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-chno="26" tvg-name="Смотрим 100% Классика [резерв]" tvg-logo="https://i.imgur.com/aASNpKq.png" group-title="Кино (резерв)",Смотрим 100% Классика [резерв]
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Prazdnik.ru" tvg-chno="28" tvg-name="Смотрим 100% Праздник [резерв]" tvg-logo="https://i.imgur.com/NEcqFse.png" group-title="Кино (резерв)",Смотрим 100% Праздник [резерв]
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-chno="29" tvg-name="Смотрим 100% Любовь [резерв]" tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="Сериалы (резерв)",Смотрим 100% Любовь [резерв]
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-chno="29" tvg-name="Смотрим 100% Любовь [резерв]" tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="Сериалы (резерв)",Смотрим 100% Любовь [резерв]
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru" tvg-chno="30" tvg-name="Смотрим 100% Сериал [резерв]" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg" group-title="Сериалы (резерв)",Смотрим 100% Сериал [резерв]
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru" tvg-chno="31" tvg-name="Смотрим 100% Мужское [резерв]" tvg-logo="https://i.imgur.com/UY3fjYU.png" group-title="Сериалы (резерв)",Смотрим 100% Мужское [резерв]
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-id="2x2.ru" tvg-chno="39" tvg-name="2x2 [резерв]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png" group-title="Развлекательные (резерв)",2x2 [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+#EXTINF:-1 tvg-id="TNT4.ru" tvg-chno="40" tvg-name="ТНТ4 [резерв]" tvg-logo="https://i.imgur.com/gBokU5i.png" group-title="Развлекательные (резерв)",ТНТ4 [резерв]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+#EXTINF:-1 tvg-id="Smotrim100k1.ru" tvg-chno="43" tvg-name="Смотрим 100% к одному [резерв]" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg" group-title="Развлекательные (резерв)",Смотрим 100% к одному [резерв]
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-chno="45" tvg-name="Смотрим 100% Детское [резерв]" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="Детям (резерв)",Смотрим 100% Детское [резерв]
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-chno="46" tvg-name="Солнце [резерв]" tvg-logo="https://i.imgur.com/HCefxaK.png" group-title="Детям (резерв)",Солнце [резерв]
+http://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Fakty.ru" tvg-chno="47" tvg-name="Смотрим 100% Факты [резерв]" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="Познавательные (резерв)",Смотрим 100% Факты [резерв]
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="UniverTV.ru" tvg-chno="48" tvg-name="Универ ТВ [резерв]" tvg-logo="https://i.imgur.com/r3u0mxr.png" group-title="Познавательные (резерв)",Универ ТВ [резерв]
+https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RZDTV.ru" tvg-chno="49" tvg-name="РЖД ТВ [резерв]" tvg-logo="https://i.imgur.com/lf1r9L6.png" group-title="Познавательные (резерв)",РЖД ТВ [резерв]
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="Prodvizhenie.ru" tvg-chno="50" tvg-name="Продвижение [резерв]" tvg-logo="https://i.imgur.com/KlsnfG9.png" group-title="Познавательные (резерв)",Продвижение [резерв]
+https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8
+#EXTINF:-1 tvg-id="FONTV.ru" tvg-chno="55" tvg-name="FON TV [резерв]" tvg-logo="https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ" group-title="Спорт (резерв)",FON TV [резерв]
+https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8

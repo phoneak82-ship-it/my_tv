@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/cache/
+epg.xml
+epg.xml.gz
+epg-report.txt

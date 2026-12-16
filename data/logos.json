@@ -1,0 +1,614 @@
+[
+{
+"channel": "2x2.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1920,
+"height": 823,
+"format": "PNG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png"
+},
+{
+"channel": "5minuttishiny.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg"
+},
+{
+"channel": "Balabol.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg"
+},
+{
+"channel": "BigAsia.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 178,
+"height": 60,
+"format": "PNG",
+"url": "https://i.imgur.com/vruuPKF.png"
+},
+{
+"channel": "Carousel.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 214,
+"format": "PNG",
+"url": "https://i.imgur.com/4wmnx1W.png"
+},
+{
+"channel": "Channel5.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 960,
+"height": 960,
+"format": "PNG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png"
+},
+{
+"channel": "ChannelOne.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 512,
+"format": "PNG",
+"url": "https://i.imgur.com/RUSX0rX.png"
+},
+{
+"channel": "Domashniy.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 2380,
+"height": 1579,
+"format": "JPEG",
+"url": "https://i.imgur.com/WaLwOyt.jpeg"
+},
+{
+"channel": "FONTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 512,
+"format": "PNG",
+"url": "https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ"
+},
+{
+"channel": "Friday.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 207,
+"format": "PNG",
+"url": "https://i.imgur.com/UfmlXxe.png"
+},
+{
+"channel": "Izvestia.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 212,
+"format": "PNG",
+"url": "https://i.imgur.com/r5HzA6J.png"
+},
+{
+"channel": "Match.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 139,
+"format": "PNG",
+"url": "https://i.imgur.com/iKZvKyP.png"
+},
+{
+"channel": "Mir.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 512,
+"format": "PNG",
+"url": "https://i.imgur.com/AqWaJT8.png"
+},
+{
+"channel": "Mir24.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 510,
+"height": 512,
+"format": "PNG",
+"url": "https://i.imgur.com/dj9c8Yd.png"
+},
+{
+"channel": "MuzSoyuz.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 202,
+"height": 104,
+"format": "PNG",
+"url": "https://i.imgur.com/Puk1Bhx.png"
+},
+{
+"channel": "MuzTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 409,
+"height": 512,
+"format": "PNG",
+"url": "https://i.imgur.com/BtqrHmz.png"
+},
+{
+"channel": "Nevskiy.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg"
+},
+{
+"channel": "NTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 576,
+"height": 371,
+"format": "PNG",
+"url": "https://i.imgur.com/9r1BKzK.png"
+},
+{
+"channel": "OsetiyaIryston.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 213,
+"height": 67,
+"format": "PNG",
+"url": "https://i.imgur.com/N0Zn4zU.png"
+},
+{
+"channel": "OTR.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1450,
+"height": 510,
+"format": "SVG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg"
+},
+{
+"channel": "Perviyotdel.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg"
+},
+{
+"channel": "Pes.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg"
+},
+{
+"channel": "Prodvizhenie.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 689,
+"height": 58,
+"format": "PNG",
+"url": "https://i.imgur.com/KlsnfG9.png"
+},
+{
+"channel": "RENTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 440,
+"height": 512,
+"format": "PNG",
+"url": "https://i.imgur.com/0Tu5lte.png"
+},
+{
+"channel": "RT.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 720,
+"height": 540,
+"format": "PNG",
+"url": "https://dtil.tmsimg.com/assets/s142401_ld_h15_aa.png?lock=720x540"
+},
+{
+"channel": "RT.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 376,
+"height": 288,
+"format": "PNG",
+"url": "https://jiotvimages.cdn.jio.com/dare_images/images/RT_TV.png"
+},
+{
+"channel": "RT.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 904,
+"height": 904,
+"format": "PNG",
+"url": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Russia%20Today.png"
+},
+{
+"channel": "RT.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 960,
+"height": 960,
+"format": "PNG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png"
+},
+{
+"channel": "RT.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 360,
+"height": 416,
+"format": "PNG",
+"url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RT/images/LOGO_HD/image.png"
+},
+{
+"channel": "Russia1.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 408,
+"height": 95,
+"format": "PNG",
+"url": "https://i.imgur.com/Osd2JHL.png"
+},
+{
+"channel": "Russia24.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 960,
+"height": 219,
+"format": "PNG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png"
+},
+{
+"channel": "RussiaK.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 960,
+"height": 219,
+"format": "PNG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png"
+},
+{
+"channel": "RUTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 245,
+"format": "PNG",
+"url": "https://i.imgur.com/Z7HUU7V.png"
+},
+{
+"channel": "RUTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 115,
+"height": 55,
+"format": "SVG",
+"url": "https://ru.tv/_nuxt/img/logo.e3ca789.svg"
+},
+{
+"channel": "RZDTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 123,
+"height": 37,
+"format": "PNG",
+"url": "https://i.imgur.com/lf1r9L6.png"
+},
+{
+"channel": "Shef.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg"
+},
+{
+"channel": "Skorayapomoshch.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 940,
+"height": 493,
+"format": "JPEG",
+"url": "https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg"
+},
+{
+"channel": "Smotrim100Detskoe.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 359,
+"height": 357,
+"format": "PNG",
+"url": "https://i.imgur.com/1hsNeTa.png"
+},
+{
+"channel": "Smotrim100Fakty.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 327,
+"height": 329,
+"format": "PNG",
+"url": "https://i.imgur.com/dB3cJzO.png"
+},
+{
+"channel": "Smotrim100Gorkogo.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1080,
+"height": 1080,
+"format": "JPEG",
+"url": "https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg"
+},
+{
+"channel": "Smotrim100k1.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1080,
+"height": 1080,
+"format": "JPEG",
+"url": "https://cdn.smotrim.ru/photobank/prod/large/156/263/96.jpg"
+},
+{
+"channel": "Smotrim100Klassika.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 269,
+"height": 268,
+"format": "PNG",
+"url": "https://i.imgur.com/aASNpKq.png"
+},
+{
+"channel": "Smotrim100Lyubov.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 359,
+"height": 359,
+"format": "PNG",
+"url": "https://i.imgur.com/4EFh0nu.png"
+},
+{
+"channel": "Smotrim100Muzhskoe.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 362,
+"height": 360,
+"format": "PNG",
+"url": "https://i.imgur.com/UY3fjYU.png"
+},
+{
+"channel": "Smotrim100Prazdnik.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 357,
+"height": 357,
+"format": "PNG",
+"url": "https://i.imgur.com/NEcqFse.png"
+},
+{
+"channel": "Smotrim100Serial.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 316,
+"height": 316,
+"format": "JPEG",
+"url": "https://cdn.smotrim.ru/photobank/prod/small/157/380/60.jpg"
+},
+{
+"channel": "Smotrim100Talkshow.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1080,
+"height": 1080,
+"format": "JPEG",
+"url": "https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg"
+},
+{
+"channel": "SmotrimChestnyyDetektiv.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 138,
+"height": 138,
+"format": "SVG",
+"url": "https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg"
+},
+{
+"channel": "Solnce.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1000,
+"height": 234,
+"format": "PNG",
+"url": "https://i.imgur.com/HCefxaK.png"
+},
+{
+"channel": "Sportivnyy.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 146,
+"format": "PNG",
+"url": "https://i.imgur.com/ujS6mMo.png"
+},
+{
+"channel": "STS.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 181,
+"format": "PNG",
+"url": "https://i.imgur.com/ilUzAeb.png"
+},
+{
+"channel": "Subbota.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 142,
+"format": "PNG",
+"url": "https://i.imgur.com/nsk8PpB.png"
+},
+{
+"channel": "TNT.ru",
+"feed": "Baltic",
+"in_use": true,
+"tags": [
+"Baltic"
+],
+"width": 1000,
+"height": 528,
+"format": "WebP",
+"url": "https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp"
+},
+{
+"channel": "TNT.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 168,
+"format": "PNG",
+"url": "https://i.imgur.com/T4A6rEI.png"
+},
+{
+"channel": "TNT4.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 126,
+"format": "PNG",
+"url": "https://i.imgur.com/gBokU5i.png"
+},
+{
+"channel": "TV3.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 512,
+"height": 439,
+"format": "PNG",
+"url": "https://i.imgur.com/JLAvq8O.png"
+},
+{
+"channel": "TVCentr.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 600,
+"height": 284,
+"format": "SVG",
+"url": "https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg"
+},
+{
+"channel": "U.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 98,
+"height": 60,
+"format": "PNG",
+"url": "https://i.imgur.com/KDZvt0Q.png"
+},
+{
+"channel": "UniverTV.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 478,
+"height": 77,
+"format": "PNG",
+"url": "https://i.imgur.com/r3u0mxr.png"
+},
+{
+"channel": "Volleyball.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 1920,
+"height": 1080,
+"format": "PNG",
+"url": "https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png"
+},
+{
+"channel": "Zvezda.ru",
+"feed": null,
+"in_use": true,
+"tags": [],
+"width": 496,
+"height": 471,
+"format": "PNG",
+"url": "https://i.imgur.com/4PAcpfM.png"
+}
+]

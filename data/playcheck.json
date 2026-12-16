@@ -1,0 +1,137 @@
+{
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTVHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_5KANALHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_OTRHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_TVCHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTVHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_STSHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIYHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3HD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNICAHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNTHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSELHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://stream.smotrim.ru/hls/karusel/playlist_3.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 576
+ },
+ "https://stream.smotrim.ru/hls2/karusel/playlist_4.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 0
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_MIRHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUTVHD/variant.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 1080
+ },
+ "https://stream.smotrim.ru/hls2/fasttv10/playlist_3.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 1080
+ },
+ "https://stream.smotrim.ru/hls3/fasttv10/playlist_3.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 1080
+ },
+ "https://stream.smotrim.ru/hls/fasttv10/playlist_3.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 1080
+ },
+ "https://stream.smotrim.ru/hls2/givc9/playlist_5.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 1080
+ },
+ "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1920x1080@4504/playlist.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 720
+ },
+ "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1280x720@3072/playlist.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 720
+ },
+ "https://cdn03.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd": {
+  "ok": true,
+  "err": "",
+  "h": 0
+ },
+ "https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 0
+ },
+ "https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 0
+ },
+ "https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8": {
+  "ok": true,
+  "err": "",
+  "h": 0
+ },
+ "https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8": {
+  "ok": false,
+  "err": "timeout",
+  "h": 0
+ }
+}
