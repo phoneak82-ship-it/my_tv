@@ -1,0 +1,67 @@
+источник: /home/runner/work/my_tv/my_tv/data/cache/epg-source.xml.gz
+окно: 2027-01-02T01:14:52.626134+00:00 .. 2027-01-04T13:14:52.626134+00:00
+каналов в плейлисте: 57
+каналов с маппингом: 52
+каналов с передачами: 52
+передач в выходном файле: 2902
+передач источника: 252123, отброшено по окну: 0
+без маппинга: Russia1Vladikavkaz.ru, Russia24Vladikavkaz.ru, 5minuttishiny.ru, UniverTV.ru, FONTV.ru
+
+по каналам:
+  1 Первый канал                         52  pervy
+  2 Россия-1                             31  rossia1
+  3 Матч ТВ                              22  match-tv
+  4 НТВ                                  51  ntv
+  5 Пятый канал                          32  5kanal-ru
+  6 Россия-К                             33  kultura
+  7 Россия-24                           116  rossia-24
+  8 Карусель                             56  karusel
+  9 ОТР                                  45  otr
+ 10 ТВ Центр                             50  tvcentr
+ 11 РЕН ТВ                               46  rentv
+ 12 СТС                                  30  sts
+ 13 Домашний                             55  domashny
+ 14 ТВ-3                                 37  tv3-ru
+ 15 Пятница!                             37  piatnica
+ 16 Звезда                               35  zvezda
+ 17 Мир                                  37  mir
+ 18 ТНТ                                  44  tnt
+ 19 Муз-ТВ                               28  muztv
+ 20 Россия 1. Владикавказ                 0  —
+ 21 Россия 24. Владикавказ                0  —
+ 22 Осетия-Ирыстон                       31  osetia-iryston
+ 23 Мир 24                              151  mir-24
+ 24 Известия                            387  izvestia
+ 25 RT                                   84  rt-news
+ 26 Смотрим 100% Классика                18  smotrim-100-klassika
+ 27 Смотрим 100% Горького                34  smotrim-100-gorkogo
+ 28 Смотрим 100% Праздник                10  smotrim-100-prazdnik
+ 29 Смотрим 100% Любовь                  17  smotrim-100-lubov
+ 30 Смотрим 100% Сериал                  56  smotrim-100-serial
+ 31 Смотрим 100% Мужское                 38  smotrim-100-muzhskoe
+ 32 Невский                              42  goldline-nevski
+ 33 Пёс                                  61  cineman-pes
+ 34 Первый отдел                         63  olsib-pervyotd
+ 35 Скорая помощь                        70  cineman-skorpom
+ 36 Шеф                                  67  olsib-shef
+ 37 Балабол                              61  velilla-balabol
+ 38 5 минут тишины                        0  —
+ 39 2x2                                  18  2na2
+ 40 ТНТ4                                 59  tnt4
+ 41 Суббота!                             88  super
+ 42 U                                    16  yu
+ 43 Смотрим 100% к одному                69  smotrim-100-k-odnomu
+ 44 Смотрим 100% Ток-шоу                 50  smotrim-100-talkshow
+ 45 Смотрим 100% Детское                 30  smotrim-100-detskoe
+ 46 Солнце                               23  solnce
+ 47 Смотрим 100% Факты                   65  smotrim-100-fakty
+ 48 Универ ТВ                             0  —
+ 49 РЖД ТВ                               46  rzhd-tv
+ 50 Продвижение                          48  prodvizhenie
+ 51 Большая Азия                         80  bolshaya-azia
+ 52 Смотрим: Честный Детектив            78  chestny-detektiv
+ 53 RU.TV                                27  ru-tv
+ 54 Муз-Союз                            106  muzsoyuz
+ 55 FON TV                                0  —
+ 56 Волейбол                             39  voleybol
+ 57 Спортивный                           33  sportivny
